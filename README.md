@@ -55,7 +55,6 @@ AI_Health_Chatbot/
 │   ├── inputs.py
 │   └── charts.py
 │
-├── train_model.py
 ├── main.py
 └── README.md
 ```
@@ -86,7 +85,7 @@ AI_Health_Chatbot/
 ### Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/AI_Health_Assistant.git
+git clone https://github.com/srinivas-pullela/AI_Health_Assistant.git
 cd AI_Health_Assistant
 ```
 
@@ -156,8 +155,6 @@ Always consult a doctor for medical advice.
 ## 👨‍💻 Author
 
 **Srinivas P**
-CSE Student 
-AI & ML Enthusiast
 
 ---
 
@@ -179,3 +176,4 @@ If you like this project:
 📢 Share it
 
 Just tell 👍
+
